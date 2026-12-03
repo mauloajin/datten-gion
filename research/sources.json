@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=4107785895384352207",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "datten｜Pizza & Pasta 祇園 イタリアン",
+    "weeklyHours": {
+      "日曜日の営業時間": "14:00-21:00",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "14:00-22:00",
+      "水曜日の営業時間": "14:00-22:00",
+      "木曜日の営業時間": "14:00-22:00",
+      "金曜日の営業時間": "14:00-22:00",
+      "土曜日の営業時間": "14:00-22:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://datten.owst.jp/",
+    "https://www.hotpepper.jp/strJ000988470/",
+    "https://www.google.com/maps?cid=4107785895384352207"
+  ],
+  "photoSource": {
+    "folder": "1GOpX1pZJLCuMespzVYU7ajIZR0zoRWoy",
+    "hero": {
+      "driveId": "1a97gzvFBTwDulFuRJk0hOHqmTKPQr4I2",
+      "title": "LINE_ALBUM_だってん_260522_3.jpg",
+      "width": 1108,
+      "height": 1477
+    },
+    "detail": {
+      "driveId": "14W8visfVDca0ElYaYbnRKB0-qMdj1lLR",
+      "title": "LINE_ALBUM_だってん_260522_5.jpg",
+      "width": 1108,
+      "height": 1477
+    }
+  },
+  "omissions": [
+    "メニューに同名料理の価格差があるため、確認できた代表料理のみ掲載。個室なし・フロア貸切との区別を維持。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
